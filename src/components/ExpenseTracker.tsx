@@ -148,7 +148,7 @@ const ExpenseSplitter: React.FC = () => {
                       amount: e.target.value,
                     }))
                   }
-                  placeholder="Amount ($)"
+                  placeholder="Amount (NPR)"
                   step="0.01"
                   className="w-full px-3 py-2 mb-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
                 />
@@ -235,7 +235,7 @@ const ExpenseSplitter: React.FC = () => {
                           {expense.description}
                         </p>
                         <p className="text-sm text-gray-600">
-                          ${expense.amount.toFixed(2)} paid by{" "}
+                          NPR.{expense.amount.toFixed(2)} paid by{" "}
                           {payer?.name || "Unknown"}
                         </p>
                         <p className="text-xs text-gray-500 mt-1">
@@ -311,7 +311,7 @@ const ExpenseSplitter: React.FC = () => {
                       <span className="font-medium">{settlement.to.name}</span>
                     </p>
                     <p className="text-lg font-bold text-purple-600">
-                      ${settlement.amount.toFixed(2)}
+                      NPR.{settlement.amount.toFixed(2)}
                     </p>
                   </div>
                 ))}
